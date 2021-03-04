@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1AC94316243D674B00C7517A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1AC94315243D674B00C7517A /* AppDelegate.m */; };
+		1AC94319243D674B00C7517A /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1AC94318243D674B00C7517A /* SceneDelegate.m */; };
+		1AC9431F243D674B00C7517A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1AC9431D243D674B00C7517A /* Main.storyboard */; };
+		1AC94321243D674D00C7517A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1AC94320243D674D00C7517A /* Assets.xcassets */; };
+		1AC94324243D674D00C7517A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1AC94322243D674D00C7517A /* LaunchScreen.storyboard */; };
+		1AC94327243D674D00C7517A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1AC94326243D674D00C7517A /* main.m */; };
+		1AC94332243D691700C7517A /* image2.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 1AC9432E243D691700C7517A /* image2.jpeg */; };
+		1AC94333243D691700C7517A /* image1.png in Resources */ = {isa = PBXBuildFile; fileRef = 1AC9432F243D691700C7517A /* image1.png */; };
+		1AC94334243D691700C7517A /* opencv2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AC94331243D691700C7517A /* opencv2.framework */; };
+		1AC94338243D696100C7517A /* OpenCVImageUtils.mm in Sources */ = {isa = PBXBuildFile; fileRef = 1AC94336243D696100C7517A /* OpenCVImageUtils.mm */; };
+		1AC94339243D696100C7517A /* ViewController.mm in Sources */ = {isa = PBXBuildFile; fileRef = 1AC94337243D696100C7517A /* ViewController.mm */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1AC94311243D674B00C7517A /* opencv_learning_ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = opencv_learning_ios.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1AC94314243D674B00C7517A /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		1AC94315243D674B00C7517A /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		1AC94317243D674B00C7517A /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		1AC94318243D674B00C7517A /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		1AC9431A243D674B00C7517A /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		1AC9431E243D674B00C7517A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		1AC94320243D674D00C7517A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1AC94323243D674D00C7517A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1AC94325243D674D00C7517A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1AC94326243D674D00C7517A /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		1AC9432E243D691700C7517A /* image2.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image2.jpeg; sourceTree = "<group>"; };
+		1AC9432F243D691700C7517A /* image1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = image1.png; sourceTree = "<group>"; };
+		1AC94331243D691700C7517A /* opencv2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = opencv2.framework; sourceTree = "<group>"; };
+		1AC94335243D696100C7517A /* OpenCVImageUtils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OpenCVImageUtils.h; sourceTree = "<group>"; };
+		1AC94336243D696100C7517A /* OpenCVImageUtils.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVImageUtils.mm; sourceTree = "<group>"; };
+		1AC94337243D696100C7517A /* ViewController.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = ViewController.mm; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AC9430E243D674B00C7517A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AC94334243D691700C7517A /* opencv2.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1AC94308243D674B00C7517A = {
+			isa = PBXGroup;
+			children = (
+				1AC94313243D674B00C7517A /* opencv_learning_ios */,
+				1AC94312243D674B00C7517A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1AC94312243D674B00C7517A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1AC94311243D674B00C7517A /* opencv_learning_ios.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1AC94313243D674B00C7517A /* opencv_learning_ios */ = {
+			isa = PBXGroup;
+			children = (
+				1AC9432D243D691700C7517A /* Images */,
+				1AC94330243D691700C7517A /* OpenCV */,
+				1AC94314243D674B00C7517A /* AppDelegate.h */,
+				1AC94315243D674B00C7517A /* AppDelegate.m */,
+				1AC94317243D674B00C7517A /* SceneDelegate.h */,
+				1AC94318243D674B00C7517A /* SceneDelegate.m */,
+				1AC9431A243D674B00C7517A /* ViewController.h */,
+				1AC94337243D696100C7517A /* ViewController.mm */,
+				1AC94335243D696100C7517A /* OpenCVImageUtils.h */,
+				1AC94336243D696100C7517A /* OpenCVImageUtils.mm */,
+				1AC9431D243D674B00C7517A /* Main.storyboard */,
+				1AC94320243D674D00C7517A /* Assets.xcassets */,
+				1AC94322243D674D00C7517A /* LaunchScreen.storyboard */,
+				1AC94325243D674D00C7517A /* Info.plist */,
+				1AC94326243D674D00C7517A /* main.m */,
+			);
+			path = opencv_learning_ios;
+			sourceTree = "<group>";
+		};
+		1AC9432D243D691700C7517A /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				1AC9432E243D691700C7517A /* image2.jpeg */,
+				1AC9432F243D691700C7517A /* image1.png */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		1AC94330243D691700C7517A /* OpenCV */ = {
+			isa = PBXGroup;
+			children = (
+				1AC94331243D691700C7517A /* opencv2.framework */,
+			);
+			path = OpenCV;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AC94310243D674B00C7517A /* opencv_learning_ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AC9432A243D674D00C7517A /* Build configuration list for PBXNativeTarget "opencv_learning_ios" */;
+			buildPhases = (
+				1AC9430D243D674B00C7517A /* Sources */,
+				1AC9430E243D674B00C7517A /* Frameworks */,
+				1AC9430F243D674B00C7517A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = opencv_learning_ios;
+			productName = opencv_learning_ios;
+			productReference = 1AC94311243D674B00C7517A /* opencv_learning_ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1AC94309243D674B00C7517A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1140;
+				ORGANIZATIONNAME = ZhangBo;
+				TargetAttributes = {
+					1AC94310243D674B00C7517A = {
+						CreatedOnToolsVersion = 11.4;
+					};
+				};
+			};
+			buildConfigurationList = 1AC9430C243D674B00C7517A /* Build configuration list for PBXProject "opencv_learning_ios" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1AC94308243D674B00C7517A;
+			productRefGroup = 1AC94312243D674B00C7517A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AC94310243D674B00C7517A /* opencv_learning_ios */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1AC9430F243D674B00C7517A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AC94332243D691700C7517A /* image2.jpeg in Resources */,
+				1AC94333243D691700C7517A /* image1.png in Resources */,
+				1AC94324243D674D00C7517A /* LaunchScreen.storyboard in Resources */,
+				1AC94321243D674D00C7517A /* Assets.xcassets in Resources */,
+				1AC9431F243D674B00C7517A /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1AC9430D243D674B00C7517A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AC94316243D674B00C7517A /* AppDelegate.m in Sources */,
+				1AC94327243D674D00C7517A /* main.m in Sources */,
+				1AC94339243D696100C7517A /* ViewController.mm in Sources */,
+				1AC94338243D696100C7517A /* OpenCVImageUtils.mm in Sources */,
+				1AC94319243D674B00C7517A /* SceneDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1AC9431D243D674B00C7517A /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1AC9431E243D674B00C7517A /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		1AC94322243D674D00C7517A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1AC94323243D674D00C7517A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1AC94328243D674D00C7517A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		1AC94329243D674D00C7517A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1AC9432B243D674D00C7517A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3BN439TQE3;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/opencv_learning_ios/OpenCV",
+				);
+				INFOPLIST_FILE = opencv_learning_ios/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.wingsmm.opencv-learning-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1AC9432C243D674D00C7517A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3BN439TQE3;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/opencv_learning_ios/OpenCV",
+				);
+				INFOPLIST_FILE = opencv_learning_ios/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.wingsmm.opencv-learning-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AC9430C243D674B00C7517A /* Build configuration list for PBXProject "opencv_learning_ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AC94328243D674D00C7517A /* Debug */,
+				1AC94329243D674D00C7517A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1AC9432A243D674D00C7517A /* Build configuration list for PBXNativeTarget "opencv_learning_ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AC9432B243D674D00C7517A /* Debug */,
+				1AC9432C243D674D00C7517A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1AC94309243D674B00C7517A /* Project object */;
+}

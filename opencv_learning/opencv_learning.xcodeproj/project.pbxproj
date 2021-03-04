@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1AA7CAE1243D62A100DF33E1 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1AA7CAE0243D62A100DF33E1 /* AppDelegate.m */; };
+		1AA7CAE6243D62A300DF33E1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1AA7CAE5243D62A300DF33E1 /* Assets.xcassets */; };
+		1AA7CAE9243D62A300DF33E1 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1AA7CAE7243D62A300DF33E1 /* Main.storyboard */; };
+		1AA7CAEC243D62A300DF33E1 /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 1AA7CAEB243D62A300DF33E1 /* main.mm */; };
+		1AA7CB24243D630D00DF33E1 /* libopencv_videoio.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF4243D630C00DF33E1 /* libopencv_videoio.3.2.dylib */; };
+		1AA7CB25243D630D00DF33E1 /* libopencv_stitching.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF5243D630C00DF33E1 /* libopencv_stitching.dylib */; };
+		1AA7CB26243D630D00DF33E1 /* libopencv_photo.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF6243D630C00DF33E1 /* libopencv_photo.3.2.0.dylib */; };
+		1AA7CB27243D630D00DF33E1 /* libopencv_videostab.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF7243D630C00DF33E1 /* libopencv_videostab.3.2.dylib */; };
+		1AA7CB28243D630D00DF33E1 /* libopencv_highgui.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF8243D630C00DF33E1 /* libopencv_highgui.3.2.dylib */; };
+		1AA7CB29243D630D00DF33E1 /* libopencv_ml.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAF9243D630C00DF33E1 /* libopencv_ml.3.2.0.dylib */; };
+		1AA7CB2A243D630D00DF33E1 /* libopencv_video.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFA243D630C00DF33E1 /* libopencv_video.3.2.dylib */; };
+		1AA7CB2B243D630D00DF33E1 /* libopencv_objdetect.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFB243D630C00DF33E1 /* libopencv_objdetect.3.2.dylib */; };
+		1AA7CB2C243D630D00DF33E1 /* libopencv_imgcodecs.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFC243D630C00DF33E1 /* libopencv_imgcodecs.3.2.dylib */; };
+		1AA7CB2D243D630D00DF33E1 /* libopencv_videoio.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFD243D630C00DF33E1 /* libopencv_videoio.3.2.0.dylib */; };
+		1AA7CB2E243D630D00DF33E1 /* libopencv_video.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFE243D630C00DF33E1 /* libopencv_video.dylib */; };
+		1AA7CB2F243D630D00DF33E1 /* libopencv_superres.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CAFF243D630C00DF33E1 /* libopencv_superres.3.2.0.dylib */; };
+		1AA7CB30243D630D00DF33E1 /* libopencv_superres.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB00243D630C00DF33E1 /* libopencv_superres.3.2.dylib */; };
+		1AA7CB31243D630D00DF33E1 /* libopencv_imgcodecs.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB01243D630C00DF33E1 /* libopencv_imgcodecs.dylib */; };
+		1AA7CB32243D630D00DF33E1 /* libopencv_stitching.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB02243D630D00DF33E1 /* libopencv_stitching.3.2.0.dylib */; };
+		1AA7CB33243D630D00DF33E1 /* libopencv_video.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB03243D630D00DF33E1 /* libopencv_video.3.2.0.dylib */; };
+		1AA7CB34243D630D00DF33E1 /* libopencv_shape.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB04243D630D00DF33E1 /* libopencv_shape.3.2.dylib */; };
+		1AA7CB35243D630D00DF33E1 /* libopencv_photo.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB05243D630D00DF33E1 /* libopencv_photo.3.2.dylib */; };
+		1AA7CB36243D630D00DF33E1 /* libopencv_calib3d.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB06243D630D00DF33E1 /* libopencv_calib3d.dylib */; };
+		1AA7CB37243D630D00DF33E1 /* libopencv_objdetect.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB07243D630D00DF33E1 /* libopencv_objdetect.dylib */; };
+		1AA7CB38243D630D00DF33E1 /* libopencv_flann.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB08243D630D00DF33E1 /* libopencv_flann.dylib */; };
+		1AA7CB39243D630D00DF33E1 /* libopencv_videostab.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB09243D630D00DF33E1 /* libopencv_videostab.3.2.0.dylib */; };
+		1AA7CB3A243D630D00DF33E1 /* libopencv_shape.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0A243D630D00DF33E1 /* libopencv_shape.dylib */; };
+		1AA7CB3B243D630D00DF33E1 /* libopencv_imgproc.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0B243D630D00DF33E1 /* libopencv_imgproc.dylib */; };
+		1AA7CB3C243D630D00DF33E1 /* libopencv_shape.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0C243D630D00DF33E1 /* libopencv_shape.3.2.0.dylib */; };
+		1AA7CB3D243D630D00DF33E1 /* libopencv_photo.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0D243D630D00DF33E1 /* libopencv_photo.dylib */; };
+		1AA7CB3E243D630D00DF33E1 /* libopencv_videostab.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0E243D630D00DF33E1 /* libopencv_videostab.dylib */; };
+		1AA7CB3F243D630D00DF33E1 /* libopencv_features2d.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB0F243D630D00DF33E1 /* libopencv_features2d.dylib */; };
+		1AA7CB40243D630D00DF33E1 /* libopencv_videoio.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB10243D630D00DF33E1 /* libopencv_videoio.dylib */; };
+		1AA7CB41243D630D00DF33E1 /* libopencv_calib3d.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB11243D630D00DF33E1 /* libopencv_calib3d.3.2.0.dylib */; };
+		1AA7CB42243D630D00DF33E1 /* libopencv_ml.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB12243D630D00DF33E1 /* libopencv_ml.dylib */; };
+		1AA7CB43243D630D00DF33E1 /* libopencv_imgproc.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB13243D630D00DF33E1 /* libopencv_imgproc.3.2.dylib */; };
+		1AA7CB44243D630D00DF33E1 /* libopencv_objdetect.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB14243D630D00DF33E1 /* libopencv_objdetect.3.2.0.dylib */; };
+		1AA7CB45243D630D00DF33E1 /* libopencv_flann.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB15243D630D00DF33E1 /* libopencv_flann.3.2.dylib */; };
+		1AA7CB46243D630D00DF33E1 /* libopencv_superres.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB16243D630D00DF33E1 /* libopencv_superres.dylib */; };
+		1AA7CB47243D630D00DF33E1 /* libopencv_calib3d.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB17243D630D00DF33E1 /* libopencv_calib3d.3.2.dylib */; };
+		1AA7CB48243D630D00DF33E1 /* libopencv_flann.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB18243D630D00DF33E1 /* libopencv_flann.3.2.0.dylib */; };
+		1AA7CB49243D630D00DF33E1 /* libopencv_ml.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB19243D630D00DF33E1 /* libopencv_ml.3.2.dylib */; };
+		1AA7CB4A243D630D00DF33E1 /* libopencv_core.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1A243D630D00DF33E1 /* libopencv_core.3.2.dylib */; };
+		1AA7CB4B243D630D00DF33E1 /* libopencv_imgproc.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1B243D630D00DF33E1 /* libopencv_imgproc.3.2.0.dylib */; };
+		1AA7CB4C243D630D00DF33E1 /* libopencv_stitching.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1C243D630D00DF33E1 /* libopencv_stitching.3.2.dylib */; };
+		1AA7CB4D243D630D00DF33E1 /* libopencv_imgcodecs.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1D243D630D00DF33E1 /* libopencv_imgcodecs.3.2.0.dylib */; };
+		1AA7CB4E243D630D00DF33E1 /* libopencv_highgui.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1E243D630D00DF33E1 /* libopencv_highgui.dylib */; };
+		1AA7CB4F243D630D00DF33E1 /* libopencv_highgui.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB1F243D630D00DF33E1 /* libopencv_highgui.3.2.0.dylib */; };
+		1AA7CB50243D630D00DF33E1 /* libopencv_core.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB20243D630D00DF33E1 /* libopencv_core.dylib */; };
+		1AA7CB51243D630D00DF33E1 /* libopencv_core.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB21243D630D00DF33E1 /* libopencv_core.3.2.0.dylib */; };
+		1AA7CB52243D630D00DF33E1 /* libopencv_features2d.3.2.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB22243D630D00DF33E1 /* libopencv_features2d.3.2.0.dylib */; };
+		1AA7CB53243D630D00DF33E1 /* libopencv_features2d.3.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 1AA7CB23243D630D00DF33E1 /* libopencv_features2d.3.2.dylib */; };
+		1AA7CB56243D634500DF33E1 /* Day01.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1AA7CB55243D634500DF33E1 /* Day01.cpp */; };
+		1AA7CB58243D636B00DF33E1 /* ViewController.mm in Sources */ = {isa = PBXBuildFile; fileRef = 1AA7CB57243D636B00DF33E1 /* ViewController.mm */; };
+		1AC9433C243D71B400C7517A /* PixelOperationUtils.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1AC9433A243D71B400C7517A /* PixelOperationUtils.cpp */; };
+		50710284E5C125D316A6889A /* Day02.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 50710FDADF9C1BF63B013B63 /* Day02.cpp */; };
+		5071070D77F9529FF2140F21 /* Day05.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5071033EB2768EE34EC465F9 /* Day05.cpp */; };
+		507109E9926A42D9174B4427 /* Day04.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 50710B2824E20036AC32D32B /* Day04.cpp */; };
+		50710B5811A130638D92AC11 /* ObjectDetection.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 507106901D1354E2683D8BF9 /* ObjectDetection.cpp */; };
+		50710ED9A7F27A186D2F9C0C /* Day03.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 50710B8EFF8458CF5D760E13 /* Day03.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1AA7CADC243D62A100DF33E1 /* opencv_learning.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = opencv_learning.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1AA7CADF243D62A100DF33E1 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		1AA7CAE0243D62A100DF33E1 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		1AA7CAE2243D62A100DF33E1 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		1AA7CAE5243D62A300DF33E1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1AA7CAE8243D62A300DF33E1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		1AA7CAEA243D62A300DF33E1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1AA7CAEB243D62A300DF33E1 /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		1AA7CAED243D62A300DF33E1 /* opencv_learning.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = opencv_learning.entitlements; sourceTree = "<group>"; };
+		1AA7CAF4243D630C00DF33E1 /* libopencv_videoio.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videoio.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAF5243D630C00DF33E1 /* libopencv_stitching.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_stitching.dylib; sourceTree = "<group>"; };
+		1AA7CAF6243D630C00DF33E1 /* libopencv_photo.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_photo.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CAF7243D630C00DF33E1 /* libopencv_videostab.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videostab.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAF8243D630C00DF33E1 /* libopencv_highgui.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_highgui.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAF9243D630C00DF33E1 /* libopencv_ml.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_ml.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CAFA243D630C00DF33E1 /* libopencv_video.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_video.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAFB243D630C00DF33E1 /* libopencv_objdetect.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_objdetect.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAFC243D630C00DF33E1 /* libopencv_imgcodecs.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgcodecs.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CAFD243D630C00DF33E1 /* libopencv_videoio.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videoio.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CAFE243D630C00DF33E1 /* libopencv_video.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_video.dylib; sourceTree = "<group>"; };
+		1AA7CAFF243D630C00DF33E1 /* libopencv_superres.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_superres.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB00243D630C00DF33E1 /* libopencv_superres.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_superres.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB01243D630C00DF33E1 /* libopencv_imgcodecs.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgcodecs.dylib; sourceTree = "<group>"; };
+		1AA7CB02243D630D00DF33E1 /* libopencv_stitching.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_stitching.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB03243D630D00DF33E1 /* libopencv_video.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_video.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB04243D630D00DF33E1 /* libopencv_shape.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_shape.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB05243D630D00DF33E1 /* libopencv_photo.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_photo.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB06243D630D00DF33E1 /* libopencv_calib3d.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_calib3d.dylib; sourceTree = "<group>"; };
+		1AA7CB07243D630D00DF33E1 /* libopencv_objdetect.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_objdetect.dylib; sourceTree = "<group>"; };
+		1AA7CB08243D630D00DF33E1 /* libopencv_flann.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_flann.dylib; sourceTree = "<group>"; };
+		1AA7CB09243D630D00DF33E1 /* libopencv_videostab.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videostab.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB0A243D630D00DF33E1 /* libopencv_shape.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_shape.dylib; sourceTree = "<group>"; };
+		1AA7CB0B243D630D00DF33E1 /* libopencv_imgproc.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgproc.dylib; sourceTree = "<group>"; };
+		1AA7CB0C243D630D00DF33E1 /* libopencv_shape.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_shape.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB0D243D630D00DF33E1 /* libopencv_photo.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_photo.dylib; sourceTree = "<group>"; };
+		1AA7CB0E243D630D00DF33E1 /* libopencv_videostab.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videostab.dylib; sourceTree = "<group>"; };
+		1AA7CB0F243D630D00DF33E1 /* libopencv_features2d.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_features2d.dylib; sourceTree = "<group>"; };
+		1AA7CB10243D630D00DF33E1 /* libopencv_videoio.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_videoio.dylib; sourceTree = "<group>"; };
+		1AA7CB11243D630D00DF33E1 /* libopencv_calib3d.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_calib3d.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB12243D630D00DF33E1 /* libopencv_ml.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_ml.dylib; sourceTree = "<group>"; };
+		1AA7CB13243D630D00DF33E1 /* libopencv_imgproc.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgproc.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB14243D630D00DF33E1 /* libopencv_objdetect.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_objdetect.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB15243D630D00DF33E1 /* libopencv_flann.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_flann.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB16243D630D00DF33E1 /* libopencv_superres.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_superres.dylib; sourceTree = "<group>"; };
+		1AA7CB17243D630D00DF33E1 /* libopencv_calib3d.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_calib3d.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB18243D630D00DF33E1 /* libopencv_flann.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_flann.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB19243D630D00DF33E1 /* libopencv_ml.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_ml.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB1A243D630D00DF33E1 /* libopencv_core.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_core.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB1B243D630D00DF33E1 /* libopencv_imgproc.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgproc.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB1C243D630D00DF33E1 /* libopencv_stitching.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_stitching.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB1D243D630D00DF33E1 /* libopencv_imgcodecs.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgcodecs.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB1E243D630D00DF33E1 /* libopencv_highgui.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_highgui.dylib; sourceTree = "<group>"; };
+		1AA7CB1F243D630D00DF33E1 /* libopencv_highgui.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_highgui.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB20243D630D00DF33E1 /* libopencv_core.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_core.dylib; sourceTree = "<group>"; };
+		1AA7CB21243D630D00DF33E1 /* libopencv_core.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_core.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB22243D630D00DF33E1 /* libopencv_features2d.3.2.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_features2d.3.2.0.dylib; sourceTree = "<group>"; };
+		1AA7CB23243D630D00DF33E1 /* libopencv_features2d.3.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_features2d.3.2.dylib; sourceTree = "<group>"; };
+		1AA7CB54243D634500DF33E1 /* Day01.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Day01.h; sourceTree = "<group>"; };
+		1AA7CB55243D634500DF33E1 /* Day01.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Day01.cpp; sourceTree = "<group>"; };
+		1AA7CB57243D636B00DF33E1 /* ViewController.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = ViewController.mm; sourceTree = "<group>"; };
+		1AC9433A243D71B400C7517A /* PixelOperationUtils.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = PixelOperationUtils.cpp; sourceTree = "<group>"; };
+		1AC9433B243D71B400C7517A /* PixelOperationUtils.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = PixelOperationUtils.hpp; sourceTree = "<group>"; };
+		507101FEC7ACBB1176D5FA62 /* Day04.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Day04.h; sourceTree = "<group>"; };
+		5071033EB2768EE34EC465F9 /* Day05.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Day05.cpp; sourceTree = "<group>"; };
+		5071038936EBAB0AB896EBB6 /* Day02.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Day02.h; sourceTree = "<group>"; };
+		507105380D391F0767A94A0C /* Day05.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Day05.h; sourceTree = "<group>"; };
+		507106901D1354E2683D8BF9 /* ObjectDetection.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ObjectDetection.cpp; sourceTree = "<group>"; };
+		50710B2824E20036AC32D32B /* Day04.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Day04.cpp; sourceTree = "<group>"; };
+		50710B8EFF8458CF5D760E13 /* Day03.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Day03.cpp; sourceTree = "<group>"; };
+		50710E8DCE66FC7C4B0D3EC4 /* Day03.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Day03.h; sourceTree = "<group>"; };
+		50710EA1CDB760752BA3006A /* ObjectDetection.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ObjectDetection.h; sourceTree = "<group>"; };
+		50710FDADF9C1BF63B013B63 /* Day02.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Day02.cpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AA7CAD9243D62A100DF33E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AA7CB37243D630D00DF33E1 /* libopencv_objdetect.dylib in Frameworks */,
+				1AA7CB4A243D630D00DF33E1 /* libopencv_core.3.2.dylib in Frameworks */,
+				1AA7CB41243D630D00DF33E1 /* libopencv_calib3d.3.2.0.dylib in Frameworks */,
+				1AA7CB32243D630D00DF33E1 /* libopencv_stitching.3.2.0.dylib in Frameworks */,
+				1AA7CB4F243D630D00DF33E1 /* libopencv_highgui.3.2.0.dylib in Frameworks */,
+				1AA7CB44243D630D00DF33E1 /* libopencv_objdetect.3.2.0.dylib in Frameworks */,
+				1AA7CB4C243D630D00DF33E1 /* libopencv_stitching.3.2.dylib in Frameworks */,
+				1AA7CB24243D630D00DF33E1 /* libopencv_videoio.3.2.dylib in Frameworks */,
+				1AA7CB4D243D630D00DF33E1 /* libopencv_imgcodecs.3.2.0.dylib in Frameworks */,
+				1AA7CB4E243D630D00DF33E1 /* libopencv_highgui.dylib in Frameworks */,
+				1AA7CB3B243D630D00DF33E1 /* libopencv_imgproc.dylib in Frameworks */,
+				1AA7CB52243D630D00DF33E1 /* libopencv_features2d.3.2.0.dylib in Frameworks */,
+				1AA7CB48243D630D00DF33E1 /* libopencv_flann.3.2.0.dylib in Frameworks */,
+				1AA7CB30243D630D00DF33E1 /* libopencv_superres.3.2.dylib in Frameworks */,
+				1AA7CB42243D630D00DF33E1 /* libopencv_ml.dylib in Frameworks */,
+				1AA7CB31243D630D00DF33E1 /* libopencv_imgcodecs.dylib in Frameworks */,
+				1AA7CB47243D630D00DF33E1 /* libopencv_calib3d.3.2.dylib in Frameworks */,
+				1AA7CB33243D630D00DF33E1 /* libopencv_video.3.2.0.dylib in Frameworks */,
+				1AA7CB2F243D630D00DF33E1 /* libopencv_superres.3.2.0.dylib in Frameworks */,
+				1AA7CB3D243D630D00DF33E1 /* libopencv_photo.dylib in Frameworks */,
+				1AA7CB2C243D630D00DF33E1 /* libopencv_imgcodecs.3.2.dylib in Frameworks */,
+				1AA7CB4B243D630D00DF33E1 /* libopencv_imgproc.3.2.0.dylib in Frameworks */,
+				1AA7CB3F243D630D00DF33E1 /* libopencv_features2d.dylib in Frameworks */,
+				1AA7CB53243D630D00DF33E1 /* libopencv_features2d.3.2.dylib in Frameworks */,
+				1AA7CB28243D630D00DF33E1 /* libopencv_highgui.3.2.dylib in Frameworks */,
+				1AA7CB26243D630D00DF33E1 /* libopencv_photo.3.2.0.dylib in Frameworks */,
+				1AA7CB34243D630D00DF33E1 /* libopencv_shape.3.2.dylib in Frameworks */,
+				1AA7CB43243D630D00DF33E1 /* libopencv_imgproc.3.2.dylib in Frameworks */,
+				1AA7CB3E243D630D00DF33E1 /* libopencv_videostab.dylib in Frameworks */,
+				1AA7CB49243D630D00DF33E1 /* libopencv_ml.3.2.dylib in Frameworks */,
+				1AA7CB46243D630D00DF33E1 /* libopencv_superres.dylib in Frameworks */,
+				1AA7CB29243D630D00DF33E1 /* libopencv_ml.3.2.0.dylib in Frameworks */,
+				1AA7CB35243D630D00DF33E1 /* libopencv_photo.3.2.dylib in Frameworks */,
+				1AA7CB50243D630D00DF33E1 /* libopencv_core.dylib in Frameworks */,
+				1AA7CB27243D630D00DF33E1 /* libopencv_videostab.3.2.dylib in Frameworks */,
+				1AA7CB45243D630D00DF33E1 /* libopencv_flann.3.2.dylib in Frameworks */,
+				1AA7CB38243D630D00DF33E1 /* libopencv_flann.dylib in Frameworks */,
+				1AA7CB36243D630D00DF33E1 /* libopencv_calib3d.dylib in Frameworks */,
+				1AA7CB39243D630D00DF33E1 /* libopencv_videostab.3.2.0.dylib in Frameworks */,
+				1AA7CB2E243D630D00DF33E1 /* libopencv_video.dylib in Frameworks */,
+				1AA7CB3C243D630D00DF33E1 /* libopencv_shape.3.2.0.dylib in Frameworks */,
+				1AA7CB2D243D630D00DF33E1 /* libopencv_videoio.3.2.0.dylib in Frameworks */,
+				1AA7CB2B243D630D00DF33E1 /* libopencv_objdetect.3.2.dylib in Frameworks */,
+				1AA7CB25243D630D00DF33E1 /* libopencv_stitching.dylib in Frameworks */,
+				1AA7CB2A243D630D00DF33E1 /* libopencv_video.3.2.dylib in Frameworks */,
+				1AA7CB51243D630D00DF33E1 /* libopencv_core.3.2.0.dylib in Frameworks */,
+				1AA7CB3A243D630D00DF33E1 /* libopencv_shape.dylib in Frameworks */,
+				1AA7CB40243D630D00DF33E1 /* libopencv_videoio.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1AA7CAD3243D62A100DF33E1 = {
+			isa = PBXGroup;
+			children = (
+				1AA7CAF3243D630C00DF33E1 /* opencv */,
+				1AA7CADE243D62A100DF33E1 /* opencv_learning */,
+				1AA7CADD243D62A100DF33E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1AA7CADD243D62A100DF33E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1AA7CADC243D62A100DF33E1 /* opencv_learning.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1AA7CADE243D62A100DF33E1 /* opencv_learning */ = {
+			isa = PBXGroup;
+			children = (
+				1AC942E4243D64F900C7517A /* cpp */,
+				1AA7CADF243D62A100DF33E1 /* AppDelegate.h */,
+				1AA7CAE0243D62A100DF33E1 /* AppDelegate.m */,
+				1AA7CAE2243D62A100DF33E1 /* ViewController.h */,
+				1AA7CB57243D636B00DF33E1 /* ViewController.mm */,
+				1AA7CAE5243D62A300DF33E1 /* Assets.xcassets */,
+				1AA7CAE7243D62A300DF33E1 /* Main.storyboard */,
+				1AA7CAEA243D62A300DF33E1 /* Info.plist */,
+				1AA7CAEB243D62A300DF33E1 /* main.mm */,
+				1AA7CAED243D62A300DF33E1 /* opencv_learning.entitlements */,
+			);
+			path = opencv_learning;
+			sourceTree = "<group>";
+		};
+		1AA7CAF3243D630C00DF33E1 /* opencv */ = {
+			isa = PBXGroup;
+			children = (
+				1AA7CAF4243D630C00DF33E1 /* libopencv_videoio.3.2.dylib */,
+				1AA7CAF5243D630C00DF33E1 /* libopencv_stitching.dylib */,
+				1AA7CAF6243D630C00DF33E1 /* libopencv_photo.3.2.0.dylib */,
+				1AA7CAF7243D630C00DF33E1 /* libopencv_videostab.3.2.dylib */,
+				1AA7CAF8243D630C00DF33E1 /* libopencv_highgui.3.2.dylib */,
+				1AA7CAF9243D630C00DF33E1 /* libopencv_ml.3.2.0.dylib */,
+				1AA7CAFA243D630C00DF33E1 /* libopencv_video.3.2.dylib */,
+				1AA7CAFB243D630C00DF33E1 /* libopencv_objdetect.3.2.dylib */,
+				1AA7CAFC243D630C00DF33E1 /* libopencv_imgcodecs.3.2.dylib */,
+				1AA7CAFD243D630C00DF33E1 /* libopencv_videoio.3.2.0.dylib */,
+				1AA7CAFE243D630C00DF33E1 /* libopencv_video.dylib */,
+				1AA7CAFF243D630C00DF33E1 /* libopencv_superres.3.2.0.dylib */,
+				1AA7CB00243D630C00DF33E1 /* libopencv_superres.3.2.dylib */,
+				1AA7CB01243D630C00DF33E1 /* libopencv_imgcodecs.dylib */,
+				1AA7CB02243D630D00DF33E1 /* libopencv_stitching.3.2.0.dylib */,
+				1AA7CB03243D630D00DF33E1 /* libopencv_video.3.2.0.dylib */,
+				1AA7CB04243D630D00DF33E1 /* libopencv_shape.3.2.dylib */,
+				1AA7CB05243D630D00DF33E1 /* libopencv_photo.3.2.dylib */,
+				1AA7CB06243D630D00DF33E1 /* libopencv_calib3d.dylib */,
+				1AA7CB07243D630D00DF33E1 /* libopencv_objdetect.dylib */,
+				1AA7CB08243D630D00DF33E1 /* libopencv_flann.dylib */,
+				1AA7CB09243D630D00DF33E1 /* libopencv_videostab.3.2.0.dylib */,
+				1AA7CB0A243D630D00DF33E1 /* libopencv_shape.dylib */,
+				1AA7CB0B243D630D00DF33E1 /* libopencv_imgproc.dylib */,
+				1AA7CB0C243D630D00DF33E1 /* libopencv_shape.3.2.0.dylib */,
+				1AA7CB0D243D630D00DF33E1 /* libopencv_photo.dylib */,
+				1AA7CB0E243D630D00DF33E1 /* libopencv_videostab.dylib */,
+				1AA7CB0F243D630D00DF33E1 /* libopencv_features2d.dylib */,
+				1AA7CB10243D630D00DF33E1 /* libopencv_videoio.dylib */,
+				1AA7CB11243D630D00DF33E1 /* libopencv_calib3d.3.2.0.dylib */,
+				1AA7CB12243D630D00DF33E1 /* libopencv_ml.dylib */,
+				1AA7CB13243D630D00DF33E1 /* libopencv_imgproc.3.2.dylib */,
+				1AA7CB14243D630D00DF33E1 /* libopencv_objdetect.3.2.0.dylib */,
+				1AA7CB15243D630D00DF33E1 /* libopencv_flann.3.2.dylib */,
+				1AA7CB16243D630D00DF33E1 /* libopencv_superres.dylib */,
+				1AA7CB17243D630D00DF33E1 /* libopencv_calib3d.3.2.dylib */,
+				1AA7CB18243D630D00DF33E1 /* libopencv_flann.3.2.0.dylib */,
+				1AA7CB19243D630D00DF33E1 /* libopencv_ml.3.2.dylib */,
+				1AA7CB1A243D630D00DF33E1 /* libopencv_core.3.2.dylib */,
+				1AA7CB1B243D630D00DF33E1 /* libopencv_imgproc.3.2.0.dylib */,
+				1AA7CB1C243D630D00DF33E1 /* libopencv_stitching.3.2.dylib */,
+				1AA7CB1D243D630D00DF33E1 /* libopencv_imgcodecs.3.2.0.dylib */,
+				1AA7CB1E243D630D00DF33E1 /* libopencv_highgui.dylib */,
+				1AA7CB1F243D630D00DF33E1 /* libopencv_highgui.3.2.0.dylib */,
+				1AA7CB20243D630D00DF33E1 /* libopencv_core.dylib */,
+				1AA7CB21243D630D00DF33E1 /* libopencv_core.3.2.0.dylib */,
+				1AA7CB22243D630D00DF33E1 /* libopencv_features2d.3.2.0.dylib */,
+				1AA7CB23243D630D00DF33E1 /* libopencv_features2d.3.2.dylib */,
+			);
+			path = opencv;
+			sourceTree = "<group>";
+		};
+		1AC942E4243D64F900C7517A /* cpp */ = {
+			isa = PBXGroup;
+			children = (
+				1AC9433A243D71B400C7517A /* PixelOperationUtils.cpp */,
+				1AC9433B243D71B400C7517A /* PixelOperationUtils.hpp */,
+				1AA7CB55243D634500DF33E1 /* Day01.cpp */,
+				1AA7CB54243D634500DF33E1 /* Day01.h */,
+				50710FDADF9C1BF63B013B63 /* Day02.cpp */,
+				5071038936EBAB0AB896EBB6 /* Day02.h */,
+				50710B8EFF8458CF5D760E13 /* Day03.cpp */,
+				50710E8DCE66FC7C4B0D3EC4 /* Day03.h */,
+				50710B2824E20036AC32D32B /* Day04.cpp */,
+				507101FEC7ACBB1176D5FA62 /* Day04.h */,
+				5071033EB2768EE34EC465F9 /* Day05.cpp */,
+				507105380D391F0767A94A0C /* Day05.h */,
+				507106901D1354E2683D8BF9 /* ObjectDetection.cpp */,
+				50710EA1CDB760752BA3006A /* ObjectDetection.h */,
+			);
+			path = cpp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AA7CADB243D62A100DF33E1 /* opencv_learning */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AA7CAF0243D62A300DF33E1 /* Build configuration list for PBXNativeTarget "opencv_learning" */;
+			buildPhases = (
+				1AA7CAD8243D62A100DF33E1 /* Sources */,
+				1AA7CAD9243D62A100DF33E1 /* Frameworks */,
+				1AA7CADA243D62A100DF33E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = opencv_learning;
+			productName = opencv_learning;
+			productReference = 1AA7CADC243D62A100DF33E1 /* opencv_learning.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1AA7CAD4243D62A100DF33E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1140;
+				ORGANIZATIONNAME = ZhangBo;
+				TargetAttributes = {
+					1AA7CADB243D62A100DF33E1 = {
+						CreatedOnToolsVersion = 11.4;
+					};
+				};
+			};
+			buildConfigurationList = 1AA7CAD7243D62A100DF33E1 /* Build configuration list for PBXProject "opencv_learning" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1AA7CAD3243D62A100DF33E1;
+			productRefGroup = 1AA7CADD243D62A100DF33E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AA7CADB243D62A100DF33E1 /* opencv_learning */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1AA7CADA243D62A100DF33E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AA7CAE6243D62A300DF33E1 /* Assets.xcassets in Resources */,
+				1AA7CAE9243D62A300DF33E1 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1AA7CAD8243D62A100DF33E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AA7CB58243D636B00DF33E1 /* ViewController.mm in Sources */,
+				1AA7CB56243D634500DF33E1 /* Day01.cpp in Sources */,
+				1AA7CAEC243D62A300DF33E1 /* main.mm in Sources */,
+				1AC9433C243D71B400C7517A /* PixelOperationUtils.cpp in Sources */,
+				1AA7CAE1243D62A100DF33E1 /* AppDelegate.m in Sources */,
+				50710284E5C125D316A6889A /* Day02.cpp in Sources */,
+				50710ED9A7F27A186D2F9C0C /* Day03.cpp in Sources */,
+				507109E9926A42D9174B4427 /* Day04.cpp in Sources */,
+				5071070D77F9529FF2140F21 /* Day05.cpp in Sources */,
+				50710B5811A130638D92AC11 /* ObjectDetection.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1AA7CAE7243D62A300DF33E1 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1AA7CAE8243D62A300DF33E1 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1AA7CAEE243D62A300DF33E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1AA7CAEF243D62A300DF33E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1AA7CAF1243D62A300DF33E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = opencv_learning/opencv_learning.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 3BN439TQE3;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = /usr/local/lib;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				INFOPLIST_FILE = opencv_learning/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/lib,
+					"$(PROJECT_DIR)/opencv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.wingsmm.opencv-learning";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		1AA7CAF2243D62A300DF33E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = opencv_learning/opencv_learning.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 3BN439TQE3;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = /usr/local/lib;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				INFOPLIST_FILE = opencv_learning/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/lib,
+					"$(PROJECT_DIR)/opencv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.wingsmm.opencv-learning";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AA7CAD7243D62A100DF33E1 /* Build configuration list for PBXProject "opencv_learning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AA7CAEE243D62A300DF33E1 /* Debug */,
+				1AA7CAEF243D62A300DF33E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1AA7CAF0243D62A300DF33E1 /* Build configuration list for PBXNativeTarget "opencv_learning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AA7CAF1243D62A300DF33E1 /* Debug */,
+				1AA7CAF2243D62A300DF33E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1AA7CAD4243D62A100DF33E1 /* Project object */;
+}
