@@ -10,6 +10,15 @@ CONFIG += thread
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
+    XRtmpStreamer/XAudioRecord.cpp \
+    XRtmpStreamer/XBilateralFilter.cpp \
+    XRtmpStreamer/XController.cpp \
+    XRtmpStreamer/XData.cpp \
+    XRtmpStreamer/XDataThread.cpp \
+    XRtmpStreamer/XFilter.cpp \
+    XRtmpStreamer/XMediaEncode.cpp \
+    XRtmpStreamer/XRtmp.cpp \
+    XRtmpStreamer/XVideoCapture.cpp \
     cameratest.cpp \
     livetest.cpp \
     main.cpp \
@@ -17,6 +26,15 @@ SOURCES += \
     xrtmpstreamer.cpp
 
 HEADERS += \
+    XRtmpStreamer/XAudioRecord.h \
+    XRtmpStreamer/XBilateralFilter.h \
+    XRtmpStreamer/XController.h \
+    XRtmpStreamer/XData.h \
+    XRtmpStreamer/XDataThread.h \
+    XRtmpStreamer/XFilter.h \
+    XRtmpStreamer/XMediaEncode.h \
+    XRtmpStreamer/XRtmp.h \
+    XRtmpStreamer/XVideoCapture.h \
     cameratest.h \
     livetest.h \
     mainwindow.h \
