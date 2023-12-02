@@ -10,11 +10,13 @@ CONFIG += c++11
 
 SOURCES += \
     cameratest.cpp \
+    livetest.cpp \
     main.cpp \
     mainwindow.cpp
 
 HEADERS += \
     cameratest.h \
+    livetest.h \
     mainwindow.h
 
 FORMS += \
@@ -23,7 +25,18 @@ FORMS += \
 # 头文件、库文件
 INCLUDEPATH += $$PWD/opencv4_64/include
 DEPENDPATH  += $$PWD/opencv4_64/include
-LIBS += -L$$PWD/opencv4_64/lib/ -lopencv_world410d
+#LIBS += -L$$PWD/opencv4_64/lib/ -lopencv_world410d
+LIBS += $$PWD/opencv4_64/lib/opencv_world410d.lib
+
+INCLUDEPATH += $$PWD/FFmpeg431dev64/include
+
+LIBS += $$PWD/FFmpeg431dev64/lib/avcodec.lib  \
+        $$PWD/FFmpeg431dev64/lib/avdevice.lib  \
+        $$PWD/FFmpeg431dev64/lib/avfilter.lib  \
+        $$PWD/FFmpeg431dev64/lib/avformat.lib  \
+        $$PWD/FFmpeg431dev64/lib/avutil.lib  \
+        $$PWD/FFmpeg431dev64/lib/swresample.lib  \
+        $$PWD/FFmpeg431dev64/lib/swscale.lib
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
