@@ -1,8 +1,9 @@
 QT       += core gui
-
+QT       += multimedia network
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
 CONFIG += c++11
+CONFIG += thread
 
 # You can make your code fail to compile if it uses deprecated APIs.
 # In order to do so, uncomment the following line.
@@ -10,22 +11,41 @@ CONFIG += c++11
 
 SOURCES += \
     cameratest.cpp \
+    livetest.cpp \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    xrtmpstreamer.cpp
 
 HEADERS += \
     cameratest.h \
-    mainwindow.h
+    livetest.h \
+    mainwindow.h \
+    xrtmpstreamer.h
 
 FORMS += \
-    mainwindow.ui
+    mainwindow.ui \
+    xrtmpstreamer.ui
 
 # 头文件、库文件
 INCLUDEPATH += $$PWD/opencv4_64/include
 DEPENDPATH  += $$PWD/opencv4_64/include
-LIBS += -L$$PWD/opencv4_64/lib/ -lopencv_world410d
+#LIBS += -L$$PWD/opencv4_64/lib/ -lopencv_world410d
+LIBS += $$PWD/opencv4_64/lib/opencv_world410d.lib
+
+INCLUDEPATH += $$PWD/FFmpeg431dev64/include
+
+LIBS += $$PWD/FFmpeg431dev64/lib/avcodec.lib  \
+        $$PWD/FFmpeg431dev64/lib/avdevice.lib  \
+        $$PWD/FFmpeg431dev64/lib/avfilter.lib  \
+        $$PWD/FFmpeg431dev64/lib/avformat.lib  \
+        $$PWD/FFmpeg431dev64/lib/avutil.lib  \
+        $$PWD/FFmpeg431dev64/lib/swresample.lib  \
+        $$PWD/FFmpeg431dev64/lib/swscale.lib
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
+
+RESOURCES += \
+    xrtmpstreamer.qrc
