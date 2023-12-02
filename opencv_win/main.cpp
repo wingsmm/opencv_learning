@@ -1,27 +1,25 @@
-#include <QCoreApplication>
-#include <QLocale>
-#include <QTranslator>
 
+#include <QApplication>
 #include <iostream>
+#include <opencv2/opencv.hpp>
+
+//#include "mainwindow.h"
 
 using namespace std;
 
+
 int main(int argc, char *argv[])
 {
+    QApplication a(argc, argv);
+//    MainWindow w;
+//    w.show();
 
-    cout << "hello world!" <<endl;
 
-    QCoreApplication a(argc, argv);
-
-    QTranslator translator;
-    const QStringList uiLanguages = QLocale::system().uiLanguages();
-    for (const QString &locale : uiLanguages) {
-        const QString baseName = "opencv_win_" + QLocale(locale).name();
-        if (translator.load(":/i18n/" + baseName)) {
-            a.installTranslator(&translator);
-            break;
-        }
-    }
-
+    // 读取图片
+    cv::Mat img = cv::imread("lena.png", cv::IMREAD_COLOR);
+    // 显示图片
+    cv::namedWindow("lena", cv::WINDOW_NORMAL);
+    cv::imshow("lena", img);
     return a.exec();
+
 }
