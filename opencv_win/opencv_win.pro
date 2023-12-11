@@ -1,46 +1,31 @@
 QT       += core gui
-QT       += multimedia network
+QT       += multimedia network opengl
+
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
-CONFIG += c++11
-CONFIG += thread
+CONFIG += c++11 thread
 
-# You can make your code fail to compile if it uses deprecated APIs.
-# In order to do so, uncomment the following line.
-#DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
+HEADERS += \
+    $$files($$PWD/XRtmpStreamer/*.h) \
+     $$files($$PWD/Xplay/*.h) \
+    cameratest.h \
+    livetest.h \
+    mainwindow.h \
+    playtest.h \
+    xrtmpstreamer.h
 
 SOURCES += \
-    XRtmpStreamer/XAudioRecord.cpp \
-    XRtmpStreamer/XBilateralFilter.cpp \
-    XRtmpStreamer/XController.cpp \
-    XRtmpStreamer/XData.cpp \
-    XRtmpStreamer/XDataThread.cpp \
-    XRtmpStreamer/XFilter.cpp \
-    XRtmpStreamer/XMediaEncode.cpp \
-    XRtmpStreamer/XRtmp.cpp \
-    XRtmpStreamer/XVideoCapture.cpp \
+    $$files($$PWD/XRtmpStreamer/*.cpp) \
+    $$files($$PWD/Xplay/*.cpp) \
     cameratest.cpp \
     livetest.cpp \
     main.cpp \
     mainwindow.cpp \
+    playtest.cpp \
     xrtmpstreamer.cpp
 
-HEADERS += \
-    XRtmpStreamer/XAudioRecord.h \
-    XRtmpStreamer/XBilateralFilter.h \
-    XRtmpStreamer/XController.h \
-    XRtmpStreamer/XData.h \
-    XRtmpStreamer/XDataThread.h \
-    XRtmpStreamer/XFilter.h \
-    XRtmpStreamer/XMediaEncode.h \
-    XRtmpStreamer/XRtmp.h \
-    XRtmpStreamer/XVideoCapture.h \
-    cameratest.h \
-    livetest.h \
-    mainwindow.h \
-    xrtmpstreamer.h
-
 FORMS += \
+    Xplay/XPlay2.ui \
     mainwindow.ui \
     xrtmpstreamer.ui
 
@@ -66,4 +51,7 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 RESOURCES += \
+    Xplay/XPlay2.qrc \
     xrtmpstreamer.qrc
+
+DISTFILES +=
