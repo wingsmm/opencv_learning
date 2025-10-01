@@ -1,3 +1,36 @@
 build-opencv_win-Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/
 build-XRtmpStreamer-Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/.qtc_clangd/compile_commands.json
 build-XRtmpStreamer-Desktop_Qt_5_15_2_MSVC2019_64bit-Debug/
+
+# OpenCV libraries
+opencv/
+opencv_win/opencv4_64/
+opencv_win/FFmpeg431dev64/
+opencv_learning_ios/opencv_learning_ios/OpenCV/
+
+# Build directories
+build-*/
+*.build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Qt
+*.pro.user
+*.qmake.stash
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
